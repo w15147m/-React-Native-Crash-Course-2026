@@ -3,13 +3,9 @@ import { Platform, StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View
-      style={style.container}
-      className="flex-1 items-center justify-center bg-slate-100 px-6 "
+    <View className="flex-1 items-center justify-center bg-slate-100 px-6 "
     >
-      <Text
-        style={style.container}
-        className="text-zinc-100 mb-2 text-lg font-semibold "
+      <Text className="text-zinc-100 mb-2 text-lg font-semibold "
       >
         Running on: {Platform.OS}
       </Text>
@@ -28,9 +24,3 @@ export default function Index() {
     </View>
   );
 }
-
-const style = StyleSheet.create({
-  container: {
-    backgroundColor: "#1a1a2e",
-  },
-});
